@@ -1,5 +1,8 @@
 # Change log
 
+### v1.5.1
+- Maintenance release
+
 ### v1.5.0
 - Migrate to Net8
 

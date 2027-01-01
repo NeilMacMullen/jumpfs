@@ -11,6 +11,9 @@ If you like, or are using this project please give it a star - thanks!
 <hr/>
 
 ## What's new?
+### v1.5.1 (Jan 2027)
+- maintenance release
+
 ### v1.5.0 (Feb 2024)
 - migrate to Net8
 
