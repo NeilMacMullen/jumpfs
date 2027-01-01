@@ -1,6 +1,6 @@
 using System;
 using Core.Extensions;
-using FluentAssertions;
+using AwesomeAssertions;
 using jumpfs.CommandLineParsing;
 using jumpfs.Commands;
 using NUnit.Framework;
