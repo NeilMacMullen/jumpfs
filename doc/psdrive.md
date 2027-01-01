@@ -1,4 +1,4 @@
-# PowerShell virtual drive (PowerShell 7.x only)
+# PowerShell virtual drive (PowerShell 7.7.1 or later)
 
 jumpfs comes with a virtual drive which is installed with the `jumpfs_install_drive $jumpfs_path "jfs"` command in your profile script.  You are free to change the name to something other than "jfs" - a single letter such as "b" makes it a little quicker to get around!
 

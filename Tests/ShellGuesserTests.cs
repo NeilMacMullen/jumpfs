@@ -1,7 +1,7 @@
 using Core;
 using Core.Bookmarking;
 using Core.EnvironmentAccess;
-using FluentAssertions;
+using AwesomeAssertions;
 using NUnit.Framework;
 using Tests.SupportClasses;
 

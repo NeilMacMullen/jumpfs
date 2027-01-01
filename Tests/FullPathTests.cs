@@ -1,6 +1,6 @@
 using Core;
 using Core.EnvironmentAccess;
-using FluentAssertions;
+using AwesomeAssertions;
 using jumpfs.Commands;
 using NUnit.Framework;
 using Tests.SupportClasses;

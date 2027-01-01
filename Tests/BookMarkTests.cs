@@ -1,6 +1,6 @@
 using Core;
 using Core.Bookmarking;
-using FluentAssertions;
+using AwesomeAssertions;
 using NUnit.Framework;
 using Tests.SupportClasses;
 

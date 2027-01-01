@@ -4,7 +4,7 @@ using Core;
 using Core.Bookmarking;
 using Core.EnvironmentAccess;
 using Core.Extensions;
-using FluentAssertions;
+using AwesomeAssertions;
 using jumpfs.Commands;
 using NUnit.Framework;
 using Tests.SupportClasses;
