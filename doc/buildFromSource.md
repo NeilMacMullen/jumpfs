@@ -3,7 +3,7 @@
 You can build jumpfs from either Windows or Linux; if you are intending to use it from both environments on the same machine, you only need to build it once.
 
 
-First, ensure that you have the [.NET 5 SDK](https://dotnet.microsoft.com/download/dotnet/5.0) installed.
+First, ensure that you have the [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0) installed.
 
 
 If you want to build the *bleeding-edge* checkout *main*

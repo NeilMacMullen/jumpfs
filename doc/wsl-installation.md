@@ -1,5 +1,5 @@
 # Installing for WSL 
-Ensure you have [.NET 5.0 for Linux](https://dotnet.microsoft.com/download/dotnet/5.0) installed.  You only need the *.NET Runtime* unless you are planning to [build from source](buildFromSource.md).
+Ensure you have the [.NET 11 Runtime for Linux](https://dotnet.microsoft.com/download/dotnet/11.0) installed. You only need the *.NET Runtime* unless you are planning to [build from source](buildFromSource.md).
 
 Next, [download](download.md) or [build](buildFromSource.md) the tool and copy the files to a folder such as `/mnt/c/tools/jumpfs`.   
 
