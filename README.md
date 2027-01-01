@@ -14,6 +14,8 @@ If you like, or are using this project please give it a star - thanks!
 ### v1.5.0 (Feb 2024)
 - migrate to Net8
 
+The current source targets .NET 11. Install the [.NET 11 Runtime](https://dotnet.microsoft.com/download/dotnet/11.0) to run the pre-built binaries, or the [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0) to build from source.
+
 See [full revision history](doc/revisionHistory.md)
 <hr/>
 
